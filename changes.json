@@ -1,36 +1,36 @@
 {
-  "from": "202612040202",
+  "from": "202612050911",
   "categories": {
     "ads": {
-      "rulesAdded": 144,
-      "rulesRemoved": 148,
-      "selectorsBefore": 84807,
+      "rulesAdded": 123,
+      "rulesRemoved": 122,
+      "selectorsBefore": 84822,
       "selectorsAfter": 84822
     },
     "indonesia": {
-      "rulesAdded": 10,
-      "rulesRemoved": 0,
-      "selectorsBefore": 16496,
-      "selectorsAfter": 16540
-    },
-    "security": {
       "rulesAdded": 0,
       "rulesRemoved": 0,
+      "selectorsBefore": 16540,
+      "selectorsAfter": 16541
+    },
+    "security": {
+      "rulesAdded": 1,
+      "rulesRemoved": 1,
       "selectorsBefore": 476,
       "selectorsAfter": 476
     },
     "privacy": {
-      "rulesAdded": 27,
-      "rulesRemoved": 11,
+      "rulesAdded": 19,
+      "rulesRemoved": 6,
       "selectorsBefore": 7,
       "selectorsAfter": 7
     },
     "annoyances": {
-      "rulesAdded": 6,
-      "rulesRemoved": 3,
-      "selectorsBefore": 136549,
-      "selectorsAfter": 136603
+      "rulesAdded": 0,
+      "rulesRemoved": 0,
+      "selectorsBefore": 136603,
+      "selectorsAfter": 136606
     }
   },
-  "to": "202612050911"
+  "to": "202612060856"
 }
