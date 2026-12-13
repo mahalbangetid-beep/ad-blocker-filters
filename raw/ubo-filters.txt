@@ -12900,7 +12900,11 @@ calgaryherald.com,calgarysun.com,canada.com,canoe.com,driving.ca,edmontonjournal
 addictinggames.com,ev.io,fantasyfootballscout.co.uk,gameknot.com,icy-veins.com,plan.livefpl.net,pocketgamer.com,poe-vault.com,probuildstats.com,thesimsresource.com,tracklock.gg,u.gg##+js(rmnt, script, /HTMLIFrameElement|JSON\[|_contentWindow/, excludes, self.__next)
 ://*/*/*/*.js|$script,3p,to=~ai|~au|~be|~br|~ch|~cz|~es|~fr|~de|~dk|~hr|~io|~jp|~nl|~pl|~ru|~tv|~uk|~edu|~gov|~net|~media|~co.jp|~co.uk|~com.au|~com.br|~org.au|~ampproject.org|~amazonaws.com|~app-mind.com|~apple.com|~awswaf.com|~bigbrain.gg|~bootstrapcdn.com|~cdn-apple.com|~cdnslate.com|~cloudflare.com|~cookiebot.com|~cookielaw.org|~dailymotion.com|~disqus.com|~facebook.com|~global-roam.com|~google.com|~googleapis.com|~gstatic.com|~inmobi.com|~instagram.com|~jquery.com|~jwpcdn.com|~jwplatform.com|~jwplayer.com|~musixmatch.com|~myshoptet.com|~onesignal.com|~onetrust.com|~paypal.com|~paypalobjects.com|~powerbeans-ai.com|~primis.tech|~privacy-center.org|~privacy-mgmt.com|~recurly.com|~spot.im|~target-video.com|~tiktok.com|~tinypass.com|~twitter.com|~uservoice.com|~wp.com|~x.com|~youtube.com|~yumpu.com,from=addictinggames.com|ev.io|fantasyfootballscout.co.uk|gameknot.com|icy-veins.com|plan.livefpl.net|pocketgamer.com|poe-vault.com|probuildstats.com|thesimsresource.com|tracklock.gg|u.gg
 ! ippen.media
+!#if !env_safari
 /^https:\/\/[a-z]{3,6}\.[a-z]+\.[a-z]{2,5}\/[a-z0-9]{3,6}\/[a-z0-9]{3,6}\/[a-z0-9]{3,6}\/.+\.js$/$script,3p,match-case,domain=24auto.de|24books.de|24garten.de|24hamburg.de|24rhein.de|24royal.de|24vita.de|absolutfussball.com|az-online.de|baden24.de|bgland24.de|buzzfeed.at|buzzfeed.de|bw24.de|chiemgau24.de|come-on.de|costanachrichten.com|dasgelbeblatt.de|deichstube.de|echo24.de|einfach-tasty.de|extratipp.com|fehmarn24.de|fnp.de|fr.de|fuldaerzeitung.de|giessener-allgemeine.de|giessener-anzeiger.de|gmuender-tagespost.de|hallo-eltern.de|hallo-muenchen.de|hanauer.de|heidelberg24.de|herbstfest-rosenheim.de|hersfelder-zeitung.de|hna.de|homeofsports.de|ingame.de|innsalzach24.de|kreis-anzeiger.de|kreisbote.de|kreiszeitung.de|kurierverlag.de|landtiere.de|lauterbacher-anzeiger.de|leinetal24.de|ludwigshafen24.de|mangfall24.de|mannheim24.de|meine-anzeigenzeitung.de|merkur.de|news.bayern|nextg.tv|oberhessische-zeitung.de|oktoberfest.bayern|op-online.de|rosenheim24.de|sauerlandkurier.de|schwaebische-post.de|serienjunkies.de|soester-anzeiger.de|suedwest24.de|torgranate.de|tz.de|usinger-anzeiger.de|volksfest-freising.de|wa.de|wahl.news|wasserburg24.de|werra-rundschau.de|wetterauer-zeitung.de|wiesn.bayern|wlz-online.de
+!#else
+/^https:\/\/[a-z][a-z][a-z][a-z]?[a-z]?[a-z]?\.[a-z]+\.[a-z][a-z][a-z]?[a-z]?[a-z]?\/[a-z0-9][a-z0-9][a-z0-9][a-z0-9]?[a-z0-9]?[a-z0-9]?\/[a-z0-9][a-z0-9][a-z0-9][a-z0-9]?[a-z0-9]?[a-z0-9]?\/[a-z0-9][a-z0-9][a-z0-9][a-z0-9]?[a-z0-9]?[a-z0-9]?\/.+\.js$/$script,3p,match-case,domain=24auto.de|24books.de|24garten.de|24hamburg.de|24rhein.de|24royal.de|24vita.de|absolutfussball.com|az-online.de|baden24.de|bgland24.de|buzzfeed.at|buzzfeed.de|bw24.de|chiemgau24.de|come-on.de|costanachrichten.com|dasgelbeblatt.de|deichstube.de|echo24.de|einfach-tasty.de|extratipp.com|fehmarn24.de|fnp.de|fr.de|fuldaerzeitung.de|giessener-allgemeine.de|giessener-anzeiger.de|gmuender-tagespost.de|hallo-eltern.de|hallo-muenchen.de|hanauer.de|heidelberg24.de|herbstfest-rosenheim.de|hersfelder-zeitung.de|hna.de|homeofsports.de|ingame.de|innsalzach24.de|kreis-anzeiger.de|kreisbote.de|kreiszeitung.de|kurierverlag.de|landtiere.de|lauterbacher-anzeiger.de|leinetal24.de|ludwigshafen24.de|mangfall24.de|mannheim24.de|meine-anzeigenzeitung.de|merkur.de|news.bayern|nextg.tv|oberhessische-zeitung.de|oktoberfest.bayern|op-online.de|rosenheim24.de|sauerlandkurier.de|schwaebische-post.de|serienjunkies.de|soester-anzeiger.de|suedwest24.de|torgranate.de|tz.de|usinger-anzeiger.de|volksfest-freising.de|wa.de|wahl.news|wasserburg24.de|werra-rundschau.de|wetterauer-zeitung.de|wiesn.bayern|wlz-online.de
+!#endif
 ! MV3 wildcard issue
 !#if ext_ubol
 ||html-load.com^$script,xhr,domain=babla.cn|babla.co.id|babla.co.th|babla.gr|babla.no|babla.ru|babla.vn|fxstreet.com|fxstreet.com.tr|fxstreet.de.com|fxstreet.es|fxstreet.fr|fxstreet.hk|fxstreet.hu|fxstreet.it|fxstreet.ru.com|gentside.co.uk|gentside.com|gentside.de|ohmymag.co.uk|ohmymag.com|ohmymag.de|wieistmeineip.at|wieistmeineip.ch|wieistmeineip.de|willyweather.co.uk|willyweather.com|willyweather.com.au|woxikon.bg|woxikon.co|woxikon.co.uk|woxikon.com|woxikon.com.br|woxikon.cl|woxikon.dk|woxikon.de|woxikon.fr|woxikon.es|woxikon.it|woxikon.mx|woxikon.nl|woxikon.pl|woxikon.pt|woxikon.ru|woxikon.se
@@ -18067,7 +18071,7 @@ xdld.pages.dev##+js(noeval-if, window.open)
 /^https:\/\/[0-9a-z]{8,}\.[a-z0-9]{7,}\.[a-z]{4,}\/[0-9a-f]{32}\/b4\/[0-9a-f]{13}\.js$/$script,3p,match-case
 
 ! Title: uBlock filters (2021)
-! Last modified: Sat, 12 Dec 2026 14:20:35 +0000
+! Last modified: Sat, 12 Dec 2026 15:50:32 +0000
 ! Description: Filters optimized for uBlock, to be used along EasyList
 ! Homepage: https://github.com/uBlockOrigin/uAssets
 ! License: https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE
@@ -21650,10 +21654,7 @@ pinterest.com##+js(trusted-rpfr, '/\{"node":\{"__typename":"Pin"[^}]+"board":\{[
 !#endif
 ! https://github.com/uBlockOrigin/uAssets/issues/25614#issuecomment-7389746723
 pinterest.com##+js(json-edit, ..data.*[?.story_pin_data.has_affiliate_products==true])
-pinterest.com##+js(trusted-replace-node-text, script, '/\{"node_id":.+?"[0-9a-z]{8}":"[-+\/0-9A-Z_a-z]{2800,}",/g', , includes, otaData)
-pinterest.com##+js(trusted-replace-xhr-response, '/\{"node_id":.+?"[0-9a-z]{8}":"[-+\/0-9A-Z_a-z]{2800,}"\},/g', , /\/get\//)
-pinterest.com##+js(trusted-replace-node-text, script, '/\{"node_id":.+?"[0-9a-z]{8}":"[-+\/0-9A-Z_a-z]{2800,}"\]/', ], includes, otaData)
-pinterest.com##+js(trusted-replace-xhr-response, '/\{"node_id":.+?"[0-9a-z]{8}":"[-+\/0-9A-Z_a-z]{2800,}"\}\]/', ], /\/get\//)
+pinterest.com##+js(json-edit, '$..data.*[?@./^[a-z0-9]{8}$/=/^[+\/\w-]{2800,}/]')
 pinterest.com##+js(edit-inbound-object, Object.getPrototypeOf, 0, .payload.response.resource_response.data.*[?.is_promoted==true])
 ! https://www.reddit.com/r/uBlockOrigin/comments/1cnhfyd/ublock_detected_on_pinterest_today_firefox/
 @@||pinterest.com^$ghide
@@ -21922,7 +21923,7 @@ onlytech.com##+js(acs, $, test)
 /fret/meow4/*$script,3p
 
 ! Title: uBlock filters (2022)
-! Last modified: Wed, 09 Dec 2026 00:19:21 +0000
+! Last modified: Sun, 13 Dec 2026 05:42:15 +0000
 ! Description: Filters optimized for uBlock, to be used along EasyList
 ! Homepage: https://github.com/uBlockOrigin/uAssets
 ! License: https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE
@@ -22515,7 +22516,6 @@ surfline.com##+js(set, Object.prototype.isPremium, true)
 ! https://github.com/uBlockOrigin/uAssets/issues/19787
 *$script,domain=surfline.com,redirect-rule=noopjs
 surfline.com##+js(set, __BACKPLANE_API__.renderOptions.showAdBlock, '')
-surfline.com#@#.ad-box:not(#ad-banner):not(:empty)
 ! https://www.reddit.com/r/uBlockOrigin/comments/1b7o7gi/im_seeing_ads_on_surflinecom/
 surfline.com##+js(aeld, timeupdate, , elements, .quiver-cam-player--ad-not-running.quiver-cam-player--free video)
 ||cdn-surfline.com/*/preroll_$image,3p,domain=surfline.com
@@ -23601,12 +23601,6 @@ discussingfilm.net##html:style(overflow: auto !important;)
 mathportal.org##ins.adsbygoogle
 mathportal.org##.googleOglasVrhCalculatorResp
 ||mathportal.org/log/
-
-! https://www.reddit.com/r/uBlockOrigin/comments/v2b6l4/asking_to_unblock_the_adblocker/
-! https://github.com/uBlockOrigin/uAssets/commit/8e9f9f843a337445a8fd71825470eb455e7c0ad0#commitcomment-75070676
-! https://github.com/uBlockOrigin/uAssets/issues/13808
-#@#.ad-placeholder
-##.ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox)
 
 ! 111.90.151.26 ads
 111.90.151.26##+js(aopr, preroll_helper.advs)
@@ -38203,7 +38197,7 @@ adhs-zentrum.de##div.box:has(.adsbygoogle)
 adhs-zentrum.de###babasbmsgx
 
 ! Title: uBlock filters (2026)
-! Last modified: Sat, 12 Dec 2026 04:20:38 +0000
+! Last modified: Sun, 13 Dec 2026 12:52:04 +0000
 ! Description: Filters optimized for uBlock, to be used along EasyList
 ! Homepage: https://github.com/uBlockOrigin/uAssets
 ! License: https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE
@@ -40485,6 +40479,8 @@ sabnzbd.org##.banner-tall
 ||ccnsad.com^
 
 ! https://github.com/uBlockOrigin/uAssets/issues/35117
+danet.vn##+js(no-fetch-if, method:HEAD)
+danet.vn##+js(set, HTMLScriptElement.prototype.onload, noopFunc)
 danet.vn##+js(nostif, .offsetHeight)
 
 ! https://github.com/uBlockOrigin/uAssets/issues/35142
@@ -40875,10 +40871,17 @@ voembed.net###uix_99_1
 portwatch-vi.xyz##.hero-copy > div:has(> div > a[rel~="sponsored"])
 portwatch-vi.xyz##main > section.wrap.section:not([id]):has(a[rel~="sponsored"])
 
+! https://github.com/uBlockOrigin/uAssets/issues/35845
+javideo.net##+js(nowoif)
+
+! https://github.com/uBlockOrigin/uAssets/issues/35844
+javeve.tv##+js(rmnt, script, puURL)
+javeve.tv##.text-center.pb-e-lg-40.pb-3
+
 
 ! Link shortener filters go into their own dedicated list
 ! Title: uBlock filters – Link shorteners
-! Last modified: Sat, 12 Dec 2026 13:49:12 +0000
+! Last modified: Sun, 13 Dec 2026 12:38:28 +0000
 ! Expires: 5 days
 ! Description: Filters optimized for uBlock, to be used along EasyList
 ! Homepage: https://github.com/uBlockOrigin/uAssets
@@ -42779,7 +42782,7 @@ pahe.ink##+js(set, history.pushState, noopFunc)
 @@*$xhr,image,script,frame,stylesheet,1p,domain=intercelestial.com|teknoasian.com|linegee.net|pahe.plus
 @@*$ghide,domain=intercelestial.com|teknoasian.com|linegee.net|pahe.plus
 $script,1p,replace=/^\(function\(.*?\(\)\}catch\([a-zA-Z0-9]{1,3}\)\{\}\}\)\(window\,document\)\;//s,domain=intercelestial.com|pahe.plus
-$script,1p,replace=/(?:(?<=([\w\x24]+)=[\w\x24]+\[([\w\x24]+)\];)(?=if\(\1\)return;[\w\x24]+\[\2\]=)|(?=if\([\w\x24]+\[([\w\x24]+)\]\)return;[\w\x24]+\[\3\]=))/return 1;/g,domain=clksz.com|srnky.com|intercelestial.com|pahe.plus|aii.sh|lnbzi.com|tpi.li|oii.la
+$script,1p,replace=/(?:(?<=([\w\x24]+)=[\w\x24]+\[([\w\x24]+)\];(?:[\w\x24]+\[[\w\x24]+\]=!!\[\];)?)(?=if\(\1\)return;[\w\x24]+\[[\w\x24]+\]=(?:!!\[\],|\{'stage'))|(?=if\([\w\x24]+\[([\w\x24]+)\]\)return;[\w\x24]+\[\3\]=!!\[\],))/return 1;/g,domain=clksz.com|srnky.com|intercelestial.com|pahe.plus|aii.sh|lnbzi.com|tpi.li|oii.la
 pahe.plus##footer, .text-left, #link-view > [href], .box-main > [href]
 pahe.plus##+js(set, blurred, false)
 ! Old Probably Dead
@@ -42808,12 +42811,7 @@ pahe.plus,intercelestial.com##+js(trusted-suppress-native-method, Document.proto
 pahe.plus,intercelestial.com##+js(aopr, HTMLAreaElement.prototype.href)
 pahe.plus,intercelestial.com##+js(aopr, HTMLIFrameElement.prototype.contentDocument)
 pahe.plus,intercelestial.com##+js(aeld, /^(?:pointerdown|pointerup|touchstart|touchend|mousedown|mouseup|click)$/, native code)
-intercelestial.com,pahe.plus##+js(trusted-replace-argument, MouseEvent, 1, json:{"bubbles":true,"cancelable":true})
-intercelestial.com,pahe.plus##+js(trusted-replace-argument, PointerEvent, 1, json:{"bubbles":true,"cancelable":true})
-intercelestial.com,pahe.plus##+js(trusted-replace-argument, WheelEvent, 1, json:{"bubbles":true,"cancelable":true})
-intercelestial.com,pahe.plus##+js(trusted-replace-argument, DragEvent, 1, json:{"bubbles":true,"cancelable":true})
-intercelestial.com,pahe.plus##+js(trusted-replace-argument, MouseEvent.prototype.initMouseEvent, 9, false)
-intercelestial.com,pahe.plus##+js(trusted-replace-argument, MouseEvent.prototype.initMouseEvent, 12, false)
+intercelestial.com,pahe.plus##+js(trusted-suppress-native-method, MouseEvent, /^click$/, abort)
 linegee.net,intercelestial.com,teknoasian.com##.right-sidebar.penci_sidebar.container,.penci-home-popular-posts.container,p,ul,li,[href*="s0-greate"],#sidebar,.post-pagination,.single-breadcrumb.penci-breadcrumb.container,.penci-move-title-above.post-image,#footer-section, .post-related, #comments, .post-share.tags-share-box, .alignleft.wp-caption
 linegee.net,intercelestial.com,teknoasian.com,pahe.plus##+js(nowoif)
 linegee.net,intercelestial.com,teknoasian.com,pahe.plus##[style*="display: block !important;"]:shadow([id])
@@ -42827,16 +42825,22 @@ intercelestial.com##^script[src*="~"]
 intercelestial.com,pahe.plus##^script[src*="/res/"]
 intercelestial.com,pahe.plus##^script[onerror*="iatserver"]
 intercelestial.com,pahe.plus##^script:has-text(/window\.__(?:s[a-z0-9]*|p[0-9]+)=/)
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Element.prototype.attachShadow, /object/, abort, !/challenges\.cloudflare\.com|hcaptcha|recaptcha/)
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, URL.createObjectURL, /object/, abort)
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html > *:matches-attr(/^data-c[0-9a-f]{8}-[a-z]+$/):remove()
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##body > *:matches-attr(/^data-c[0-9a-f]{8}-[a-z]+$/):remove()
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##[role="dialog"][aria-label*="AdBlock" i]:remove()
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html > *:has(> [role="alertdialog"][aria-modal="true"]):remove()
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##body > *:has(> [role="alertdialog"][aria-modal="true"]):remove()
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Element.prototype.attachShadow, /^/, abort, !/challenges\.cloudflare\.com|hcaptcha|recaptcha/)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, URL.createObjectURL, /^/, abort)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Element.prototype.setHTMLUnsafe, /^/, abort)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Document.parseHTMLUnsafe, /^/, abort)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Node.prototype.appendChild, Element.prototype.attachShadow)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Node.prototype.appendChild, Element.prototype.setHTMLUnsafe)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Node.prototype.appendChild, Document.parseHTMLUnsafe)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html > :not(head):not(body):not(iframe)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html > iframe
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html > *:matches-attr(/^data-c[0-9a-f]{8}-[a-z]+$/)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##body > *:matches-attr(/^data-c[0-9a-f]{8}-[a-z]+$/)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##:is([role="dialog"], [role="alertdialog"])[aria-label*="AdBlock" i]:remove()
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html > *:has(> [role="alertdialog"])
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##body > *:has(> [role="alertdialog"])
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html:style(overflow: auto !important)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##body:style(overflow: auto !important)
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(set-constant, document.prerendering, true)
 ! From Adguard
 intercelestial.com#@#+js(adjust-setTimeout, '', *, 0.1)
 ||admediacore.com^$all
@@ -42858,12 +42862,11 @@ aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(no-xhr-if, /pagead2\.goo
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(acs, EventTarget.prototype.addEventListener, delete window)
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(aeld, DOMContentLoaded, /checkAdblockUser|bypOnSyntheticClick/)
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(nostif, checkAdblock)
-aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(nosiif, -0x)
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(set, blurred, false)
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(rpnt, script, offsetHeight, offsetHeight+100)
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##a[href][target="_blank"]
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##.td-post-template-default.td-container, .banner-inner
-aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##*:not(html, body):has(button[style*="border"][style*="gradient"])
+aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##*:not(html, body):has(button[style*="border"][style*="shadow"])
 ! Mid Page
 financeguidz.com,techbixby.com,healthylifez.com,policiesreview.com,hosttbuzz.com,loanbixby.com,ensuretips.com##+js(nowoif)
 financeguidz.com,techbixby.com,healthylifez.com,policiesreview.com,hosttbuzz.com,loanbixby.com,ensuretips.com##+js(nano-sib, /countdown--|getElementById/, *, 0.001)
@@ -42875,7 +42878,8 @@ financeguidz.com,techbixby.com,healthylifez.com,policiesreview.com,hosttbuzz.com
 ||aii.sh/webroot/cloud_theme/img/downloadbaner.png
 @@*$ghide,domain=aii.sh|lnbzi.com|clksz.com|tpi.li|oii.la|srnky.com
 @@.js$xhr,domain=aii.sh|lnbzi.com|clksz.com|tpi.li|oii.la|srnky.com
-$script,1p,replace=/(\\[a-z0-9]{3}){3,}//g,domain=clksz.com|srnky.com|intercelestial.com|pahe.plus|aii.sh|lnbzi.com|tpi.li|oii.la
+$script,1p,replace=/function\s*\(\s*\)\s*\{\s*\(function\s*\(\s*\)\s*\{\s*var/function(){return;(function(){return; var/g,domain=clksz.com|srnky.com|intercelestial.com|pahe.plus|aii.sh|lnbzi.com|tpi.li|oii.la
+$script,1p,replace=/(?<=[{;]\s*)(?=var\s+[\w\x24]+\s*=\s*['"]__x[0-9a-f'"+\s]{6,}__['"]\s*,\s*[\w\x24]+\s*=\s*['"]__x)/return;/,domain=srnky.com|clksz.com|aii.sh|lnbzi.com|tpi.li|oii.la
 $script,1p,replace=/(?<=\)\{)(?=try\{(?:var|const|let) [\w\x24]+=-?parseInt\()/break;/g,domain=clksz.com|srnky.com|intercelestial.com|pahe.plus|aii.sh|lnbzi.com|tpi.li|oii.la
 $script,1p,replace=/(?<=[\w\x24]+=function\(\)\{)(?=return [\w\x24]+;\})/throw 0;/g,domain=clksz.com|srnky.com|intercelestial.com|pahe.plus|aii.sh|lnbzi.com|tpi.li|oii.la
 
