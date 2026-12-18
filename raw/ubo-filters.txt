@@ -18077,7 +18077,7 @@ xdld.pages.dev##+js(noeval-if, window.open)
 /^https:\/\/[0-9a-z]{8,}\.[a-z0-9]{7,}\.[a-z]{4,}\/[0-9a-f]{32}\/b4\/[0-9a-f]{13}\.js$/$script,3p,match-case
 
 ! Title: uBlock filters (2021)
-! Last modified: Thu, 17 Dec 2026 05:06:34 +0000
+! Last modified: Thu, 17 Dec 2026 10:39:21 +0000
 ! Description: Filters optimized for uBlock, to be used along EasyList
 ! Homepage: https://github.com/uBlockOrigin/uAssets
 ! License: https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE
@@ -21658,8 +21658,6 @@ boainformacao.com.br##+js(no-xhr-if, adsbygoogle)
 pinterest.com##div[role="listitem"]:has(div[data-test-id="related-pins-name"] > div[role="button"] > div + div > div[style="-webkit-line-clamp: 1;"]):not(:has(a[href*="/pin/"]))
 pinterest.com##+js(trusted-rpfr, '/\{"node":\{"__typename":"Pin"[^}]+"board":\{[^}]+"owner":\{[^}]+\}[^}]+\}[^}]+"isPromoted":true.+?"cursor":null\},/g', '', /stream)
 !#endif
-! https://github.com/uBlockOrigin/uAssets/issues/25614
-pinterest.com##+js(edit-outbound-object, Array.prototype.filter, $.*[?.is_promoted==true])
 ! https://www.reddit.com/r/uBlockOrigin/comments/1cnhfyd/ublock_detected_on_pinterest_today_firefox/
 @@||pinterest.com^$ghide
 
@@ -21927,7 +21925,7 @@ onlytech.com##+js(acs, $, test)
 /fret/meow4/*$script,3p
 
 ! Title: uBlock filters (2022)
-! Last modified: Mon, 14 Dec 2026 15:13:47 +0000
+! Last modified: Thu, 17 Dec 2026 14:53:46 +0000
 ! Description: Filters optimized for uBlock, to be used along EasyList
 ! Homepage: https://github.com/uBlockOrigin/uAssets
 ! License: https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE
@@ -25357,15 +25355,14 @@ chip.de##.avast-box
 chip.de##.ae-banner
 chip.de##.Hor-0
 chip.de##.RUC-DownloadButton-Wrap:has(> span:has-text(/^ANZEIGE$/))
-chip.de##.Grid-Wrapper > div:not([id], [class]):has(> div > a[href^="https://www.chip.de/ratgeber/software/"] > span > img[src^="https://quadro.burda-forward.de/"][alt=""]:only-child)
-chip.de##div:not([id], [class]):has(> a[href^="https://www.chip.de/news/auto-fahrrad/"]:only-child > span > img[src^="https://quadro.burda-forward.de/"][alt=""]:only-child)
-chip.de##div:not([id], [class]):has(> a[href^="https://www.chip.de/news/auto-fahrrad/"]:only-child > span > span > img[src^="https://quadro.burda-forward.de/"][alt=""]:only-child)
+chip.de##div:not([id], [class]):has(> div:only-child > a[href^="https://www.chip.de/"]:only-child > span:only-child > img[src^="https://quadro.burda-forward.de/"][alt=""]:only-child)
+chip.de##div:not([id], [class]):has(> a[href^="https://www.chip.de/"]:only-child > span:only-child > span:only-child  > img[src^="https://quadro.burda-forward.de/"][alt=""]:only-child)
 ! restore speed (the anti adblock script causing lag spikes)
 !#if cap_html_filtering
-www.chip.de##^script:has-text(/\(\'[a-zA-Z]+\'\, [0-9]{3}\)\]\) \{/)
+www.chip.de##^script:has-text(/\(\'\w{4,13}\'\, \d{3}\)\]/)
 www.chip.de##^script:has-text(/\"\,\"clickp\"\:\"[0-9]{1,2}\"/)
 !#else
-www.chip.de##+js(rmnt, script, /\(\'[a-zA-Z]+\'\, [0-9]{3}\)\]\) \{/)
+www.chip.de##+js(rmnt, script, /\(\'\w{4\,13}\'\, \d{3}\)\]/)
 www.chip.de##+js(rmnt, script, /\"\,\"clickp\"\:\"[0-9]{1\,2}\"/)
 !#endif
 ||nah-versorger.de^$3p
@@ -25376,6 +25373,8 @@ www.chip.de##+js(rmnt, script, /\"\,\"clickp\"\:\"[0-9]{1\,2}\"/)
 ||free.webcompanion.com/*/*partner=*&campaign=$popup,doc
 ||free.webcompanion.com/*/*campaign=*&partner=$popup,doc
 ||bdu.bitdriverupdater.com/*&utm_source=$popup,doc
+||opera.com/de/partner/chipde?utm_source=chipde$popup,doc
+||avast.com/de-de/*&utm_source=chipde$popup,doc
 praxistipps.chip.de##div[data-bc-data-trackvars]
 ! https://github.com/orgs/uBlockOrigin/teams/ublock-filters-volunteers/discussions/448
 chip.de##:root:style(--topbanner-height-min:unset!important;--topbanner-height-max:unset!important;)
@@ -38177,7 +38176,7 @@ adhs-zentrum.de##div.box:has(.adsbygoogle)
 adhs-zentrum.de###babasbmsgx
 
 ! Title: uBlock filters (2026)
-! Last modified: Wed, 16 Dec 2026 21:49:06 +0000
+! Last modified: Thu, 17 Dec 2026 13:09:57 +0000
 ! Description: Filters optimized for uBlock, to be used along EasyList
 ! Homepage: https://github.com/uBlockOrigin/uAssets
 ! License: https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE
@@ -40884,6 +40883,17 @@ tranimaci.com##+js(trusted-replace-argument, JSON.parse, 0, repl:/"preRollAds":/
 ! https://github.com/uBlockOrigin/uAssets/issues/27406
 @@||lequipe.fr^$ghide
 
+! https://github.com/uBlockOrigin/uAssets/issues/35917
+||tools.realgm.com/catch_rp.js
+realgm.com##.container.clearfix.wrapper.main > div:first-child:has(sellwild-ad)
+realgm.com##.small-column-right > div:has(sellwild-ad)
+realgm.com##.interior-column-left > div:has(sellwild-ad)
+basketball.realgm.com##div.realgm-recirc:nth-of-type(7)
+
+! https://www.reddit.com/r/uBlockOrigin/comments/1yn1v95/
+||html-load.com^$script,xhr,domain=procyclingstats.com
+||vividcoast.me^$3p,script,redirect=noop.js
+procyclingstats.com##.desktop-ad
 
 
 ! Link shortener filters go into their own dedicated list
