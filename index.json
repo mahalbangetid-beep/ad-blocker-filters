@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "version": "202612190623",
-  "generatedAt": "2026-12-19T06:23:56.449Z",
+  "version": "202612200631",
+  "generatedAt": "2026-12-20T06:31:14.660Z",
   "totals": {
-    "rules": 40403,
+    "rules": 40405,
     "defaultRules": 18392,
     "guaranteedStaticRules": 30000
   },
@@ -16,18 +16,18 @@
       "defaultEnabled": true,
       "language": null,
       "ruleCount": 17210,
-      "networkFilters": 89911,
+      "networkFilters": 90235,
       "cosmeticFilters": 56540,
       "files": {
         "rules": {
           "path": "rules/ads.json",
-          "sha256": "e27ed4d19d5b955abe6ce4eaf0889c42b09da8c6c770d77c0f11a9059fff0ef1",
-          "bytes": 4693916
+          "sha256": "7fb2da225a54a74c3a712e3bfecb18678660f881a372e7e8b2a2dae70c445bb1",
+          "bytes": 4700763
         },
         "cosmetic": {
           "path": "cosmetic/ads.json",
-          "sha256": "756c02ebef9bc65de7589831aca9eaec7f58a449c4d3806060c1043ead4d1144",
-          "bytes": 3362561
+          "sha256": "2bb64ecd54f43a737974ff5604a003f9101576bd05bb02c89e347b5b5d711fbb",
+          "bytes": 3363108
         }
       },
       "sources": [
@@ -40,11 +40,11 @@
           "from": null,
           "status": "fresh",
           "error": null,
-          "version": "202612190607",
+          "version": "202612200617",
           "expires": "4 days (update frequency)",
-          "sha256": "9d0758793ea877526b2f35366bb4d934e22b8bc26f5e39d197280e7ac0b60619",
-          "networkFilters": 55077,
-          "cosmeticFilters": 24500,
+          "sha256": "d39cfc5f65ad512ea7b8e672523e60cbe083f4086bd68465d8d94da75f72144f",
+          "networkFilters": 55390,
+          "cosmeticFilters": 24507,
           "skipped": {
             "popup": 2760,
             "badfilter": 27,
@@ -64,10 +64,10 @@
           "from": null,
           "status": "fresh",
           "error": null,
-          "version": "202612190612",
+          "version": "202612200622",
           "expires": "1 hours (update frequency)",
-          "sha256": "42b880846a20810c3d801358685c9271c4cd9e47d466ad9d3e242ced0087b6d2",
-          "networkFilters": 3434,
+          "sha256": "248793695e0f5eb5b94aff3d2e3179050d82f91b5511d5485f17a6af04b7033b",
+          "networkFilters": 3443,
           "cosmeticFilters": 517,
           "skipped": {
             "snippet": 2253,
@@ -91,9 +91,9 @@
           "from": "AdBlock",
           "status": "fresh",
           "error": null,
-          "version": "202612190612",
+          "version": "202612200622",
           "expires": "1 days (update frequency)",
-          "sha256": "babac1974f01a04f8ae5846bfa18085aa4e69a3a6c72aad075bcbed02b644475",
+          "sha256": "6c7e9630c68727d80f6ab97bb8ab4008ab9da38da3f7841b16627a7642b94db4",
           "networkFilters": 2513,
           "cosmeticFilters": 461,
           "skipped": {
@@ -112,11 +112,11 @@
           "error": null,
           "version": "Mon, 14 Dec 2026 01:03:37 +0000",
           "expires": "5 days",
-          "sha256": "b19f9296eb7d97d0c878f5920d7e3758594e37b4fa59d956f6c5effd772068d4",
-          "networkFilters": 3888,
-          "cosmeticFilters": 6095,
+          "sha256": "8172367d15a56fe50ae8e01565fa65223fa31e9acc021536227b21f69b547e40",
+          "networkFilters": 3887,
+          "cosmeticFilters": 6096,
           "skipped": {
-            "scriptlet": 9511,
+            "scriptlet": 9507,
             "procedural": 1196,
             "option:replace": 11,
             "option:redirect": 648,
@@ -126,7 +126,7 @@
             "badfilter": 34,
             "popup": 123,
             "option:csp": 64,
-            "regex": 267,
+            "regex": 268,
             "option:removeparam": 44,
             "html-filter": 2,
             "option:header": 12,
@@ -149,13 +149,13 @@
           "from": null,
           "status": "fresh",
           "error": null,
-          "version": "Fri, 18 Dec 2026 12:45:50 +0000",
+          "version": "Sat, 19 Dec 2026 22:23:16 +0000",
           "expires": "8 hours",
-          "sha256": "e7fb52b97da636fc237f92c82c6dade63f79e796f176ffc39d58e854a0152198",
+          "sha256": "a86978d9728d7f6d59a481a515d843bead530e7ac0c95c027dea88954d9fef20",
           "networkFilters": 55,
-          "cosmeticFilters": 70,
+          "cosmeticFilters": 71,
           "skipped": {
-            "procedural": 44,
+            "procedural": 48,
             "scriptlet": 245,
             "regex": 10,
             "badfilter": 6,
@@ -163,7 +163,7 @@
             "option:redirect": 9,
             "domain": 3,
             "option:redirect-rule": 2,
-            "unsupported-cosmetic": 4,
+            "unsupported-cosmetic": 2,
             "popup": 5,
             "option:uritransform": 4,
             "option:csp": 1
@@ -214,19 +214,19 @@
           "from": null,
           "status": "fresh",
           "error": null,
-          "version": "2.5.12.60",
+          "version": "2.5.12.83",
           "expires": "5 days (update frequency)",
-          "sha256": "8a76522292ee4d5a99c1426f688ac90e2d8c67ba3728d8db3e788ce630801d0c",
-          "networkFilters": 23653,
-          "cosmeticFilters": 24685,
+          "sha256": "318c6518b5b3ea5ff7b9355ed98afcb6327ec1a2f76140b91f1ca0ebb1aa8f4f",
+          "networkFilters": 23656,
+          "cosmeticFilters": 24676,
           "skipped": {
             "popup": 106,
             "option:redirect-rule": 43,
             "regex": 201,
-            "option:redirect": 694,
+            "option:redirect": 692,
             "badfilter": 76,
             "non-ascii": 5,
-            "scriptlet": 4449,
+            "scriptlet": 4443,
             "procedural": 3133,
             "domain": 459,
             "option:csp": 24,
@@ -263,8 +263,8 @@
         },
         "cosmetic": {
           "path": "cosmetic/indonesia.json",
-          "sha256": "c11e7f0aadf4e078fed5d694c72d1cee6f99ba934761cce7053b64c991061f90",
-          "bytes": 595775
+          "sha256": "5a01c004e759e7cf94ed8921ca485dda48dee2fa4ec5c54dc4d5da86e4d9c3a7",
+          "bytes": 595942
         }
       },
       "sources": [
@@ -277,11 +277,11 @@
           "from": null,
           "status": "fresh",
           "error": null,
-          "version": "202612181438",
+          "version": "202612200024",
           "expires": "4 days (update frequency)",
-          "sha256": "e3288f43ff2c9b4bc7c11004a995621d9e26c410828cb71c1d89e55faea5bbbf",
+          "sha256": "2d40bd779d7ea0403b077399211235816c3d5275e64abf5dd8c52f25eda29bf4",
           "networkFilters": 3713,
-          "cosmeticFilters": 5848,
+          "cosmeticFilters": 5846,
           "skipped": {
             "popup": 648,
             "regex": 1,
@@ -290,7 +290,7 @@
             "scriptlet": 51,
             "unsupported-cosmetic": 1,
             "option:rewrite": 12,
-            "domain": 138
+            "domain": 139
           }
         },
         {
@@ -302,11 +302,11 @@
           "from": null,
           "status": "fresh",
           "error": null,
-          "version": "Fri, 18 Dec 2026 17:30:00 GMT",
+          "version": "Sat, 19 Dec 2026 17:56:51 GMT",
           "expires": "1 days",
-          "sha256": "b51d02cc7227c881351ab42adab35efe8919f545b5f2681882427b93c0ad8c0d",
+          "sha256": "606e75a4bc63492bbef46ff58c725314c9e24260c3eb265c8e837c826bb1a4b8",
           "networkFilters": 1486,
-          "cosmeticFilters": 5076,
+          "cosmeticFilters": 5078,
           "skipped": {
             "regex": 10,
             "procedural": 219,
@@ -417,14 +417,14 @@
       "description": "Pelacak dan analitik (EasyPrivacy, uBlock Privacy, AdGuard Tracking Protection)",
       "defaultEnabled": false,
       "language": null,
-      "ruleCount": 10215,
-      "networkFilters": 57933,
+      "ruleCount": 10216,
+      "networkFilters": 57941,
       "cosmeticFilters": 7,
       "files": {
         "rules": {
           "path": "rules/privacy.json",
-          "sha256": "e82b5c3dfb1f1b6d549c3609c611a282b18a462a068585ecdea641274afb8fa2",
-          "bytes": 2616931
+          "sha256": "35a3546aac5f4e8bca127f5610121e80f9dc268ba482b4e2300d23832e0ec6da",
+          "bytes": 2617192
         },
         "cosmetic": {
           "path": "cosmetic/privacy.json",
@@ -442,10 +442,10 @@
           "from": null,
           "status": "fresh",
           "error": null,
-          "version": "202612190607",
+          "version": "202612200617",
           "expires": "4 days (update frequency)",
-          "sha256": "769ebaaf5ccce3030842395f235b8f66285b258ddff26856e95dee25a0df9851",
-          "networkFilters": 56995,
+          "sha256": "a157ca17dbaa9407707fbe502fa85d96ae17447149155ba7cfe984e224031168",
+          "networkFilters": 57002,
           "cosmeticFilters": 2,
           "skipped": {
             "badfilter": 23,
@@ -470,10 +470,10 @@
           "from": null,
           "status": "fresh",
           "error": null,
-          "version": "Thu, 17 Dec 2026 18:05:53 +0000",
+          "version": "Sat, 19 Dec 2026 18:09:16 +0000",
           "expires": "7 days",
-          "sha256": "6462768fa2de0fe5de627af923d6e10492bcaebd3f9ce75c3bb866f1b3d3a318",
-          "networkFilters": 938,
+          "sha256": "f534c63fe79a272368f78c297cb524132476e8be14d8396a418a46ba45cd0689",
+          "networkFilters": 939,
           "cosmeticFilters": 5,
           "skipped": {
             "option:redirect": 37,
@@ -512,19 +512,19 @@
       "description": "Pop-up cookie, widget media sosial, notifikasi, dan gangguan lain",
       "defaultEnabled": false,
       "language": null,
-      "ruleCount": 8984,
-      "networkFilters": 11015,
-      "cosmeticFilters": 89061,
+      "ruleCount": 8985,
+      "networkFilters": 11017,
+      "cosmeticFilters": 89062,
       "files": {
         "rules": {
           "path": "rules/annoyances.json",
-          "sha256": "b8ddc8a39b5dd803f65dacabe49769b65360dabe7e7ac5737495a1bc6699d69a",
-          "bytes": 1602189
+          "sha256": "f694ce67ac9a2260560f767d387246f1f92f814a982a1ed0c4e6b0408b1f0b99",
+          "bytes": 1602366
         },
         "cosmetic": {
           "path": "cosmetic/annoyances.json",
-          "sha256": "27d5461a923d521723153b1de7f34e0c785369f511fe484a6379ff88ad54c81e",
-          "bytes": 4980918
+          "sha256": "f196cfefecba957787b544d02bab63c02cb94d6846e94abd252fdfe9f889ff34",
+          "bytes": 4981004
         }
       },
       "sources": [
@@ -537,11 +537,11 @@
           "from": "AdBlock",
           "status": "fresh",
           "error": null,
-          "version": "202612190400",
+          "version": "202612191135",
           "expires": "9 days (update frequency)",
-          "sha256": "4f2cf879f3b298d7d6294d58264250a600aec7932336446b227042645f04cfd6",
+          "sha256": "97293717e967158d713d0c6a7382a3de77d15aec437a90968632e1f1e2de7fb8",
           "networkFilters": 4159,
-          "cosmeticFilters": 46895,
+          "cosmeticFilters": 46896,
           "skipped": {
             "domain": 45,
             "procedural": 1413,
@@ -560,9 +560,9 @@
           "from": null,
           "status": "fresh",
           "error": null,
-          "version": "Fri, 18 Dec 2026 05:38:48 +0000",
+          "version": "Sun, 20 Dec 2026 01:09:04 +0000",
           "expires": "7 days",
-          "sha256": "e84e0c2598b5512ee2f71b399b04a82ea6269a488a262567a5c4ed2f9f989783",
+          "sha256": "0e456f72132138de0398c0238e14f2c5c74af3fbea86e5cff2e01bee462261b0",
           "networkFilters": 154,
           "cosmeticFilters": 521,
           "skipped": {
@@ -590,9 +590,9 @@
           "from": null,
           "status": "fresh",
           "error": null,
-          "version": "Mon, 14 Dec 2026 18:45:17 +0000",
+          "version": "Sat, 19 Dec 2026 19:25:10 +0000",
           "expires": "7 days",
-          "sha256": "798c031531a1eb27506dca2cca96a28832a612edb535c3d1b1a0b5cc3e4d837a",
+          "sha256": "6990224dc905a1076640e9b27fe0c0deb9e59fc28270e1540ac1064ada081e25",
           "networkFilters": 61,
           "cosmeticFilters": 99,
           "skipped": {
@@ -611,16 +611,16 @@
           "from": null,
           "status": "fresh",
           "error": null,
-          "version": "2.2.90.43",
+          "version": "2.2.90.49",
           "expires": "5 days (update frequency)",
-          "sha256": "007d4e9dd7feaefaf6ed0eef1f8a410d023f80f56322f2292710d7c6e271eb2a",
-          "networkFilters": 6641,
+          "sha256": "1c4af41584cf55904f5e8c8c640e7f390a5385e97f7f848fe25c960a881d60ed",
+          "networkFilters": 6643,
           "cosmeticFilters": 41546,
           "skipped": {
             "regex": 13,
             "domain": 365,
-            "procedural": 8795,
-            "scriptlet": 3613,
+            "procedural": 8791,
+            "scriptlet": 3606,
             "option:redirect": 82,
             "badfilter": 5,
             "option:redirect-rule": 1,
