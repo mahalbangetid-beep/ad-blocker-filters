@@ -1,8 +1,8 @@
 [Adblock Plus 3.1]
-! Checksum: C30WAkFhHMCQKEIeCt5lPg
-! Version: 202612250732
+! Checksum: F6+47C9QBSvIywLcn7sprg
+! Version: 202612260712
 ! Title: ABP filters
-! Last modified: 25 Dec 2026 07:32 UTC
+! Last modified: 26 Dec 2026 07:12 UTC
 ! Expires: 1 hours (update frequency)
 ! Homepage: https://gitlab.com/eyeo/anti-cv/abp-filters-anti-cv
 !
@@ -539,6 +539,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||adorableplate.me^
 ||adorableplate.org^
 ||adorableplate.pro^
+||adorablewillow.pro^
 ||ad-shield.cc^
 ||ad-shield.dev^
 ||adshield-fallback-dev-wskxz.b-cdn.net^
@@ -568,6 +569,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||aliveharbor.me^
 ||alivelinen.com^
 ||aliveorchid.com^
+||alivequail.com^
 ||aliverock.pro^
 ||alpacaearth.org^
 ||alpacalotus.com^
@@ -633,11 +635,13 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||awarecrown.com^
 ||awareroad.info^
 ||awaretomato.com^
+||awesomedahlia.com^
 ||awesomemusic.org^
 ||awesomeoval.info^
 ||awesomeoval.me^
 ||badgerflower.mobi^
 ||badgerflower.pro^
+||badgerrose.me^
 ||badgertulip.com^
 ||bahpartridge.com^
 ||bahpfftunder.com^
@@ -712,6 +716,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||breezyiron.org^
 ||breezyrabbit.com^
 ||breezyspoon.com^
+||brightanimal.me^
 ||brightborder.me^
 ||brightborder.org^
 ||brightcoral.biz^
@@ -814,6 +819,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||cleankettle.com^
 ||cleargarden.me^
 ||clearjersey.com^
+||clearkayak.me^
 ||clearparcel.info^
 ||clearparcel.me^
 ||clearparcel.pro^
@@ -858,6 +864,8 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||corksadly.com^
 ||correctlynow.com^
 ||cosmosmountain.com^
+||cosmosstorm.mobi^
+||cosmosstorm.pro^
 ||cougarblossom.com^
 ||cougarwind.info^
 ||coyoteshell.com^
@@ -899,6 +907,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||daffodilalder.com^
 ||daffodilforest.me^
 ||daffodilfrost.mobi^
+||daffodilheath.org^
 ||daffodilrock.mobi^
 ||dailysubsidy.com^
 ||daintilyrare.com^
@@ -985,6 +994,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||evenyippee.com^
 ||evenyumbroadlywitharmoire.com^
 ||evergreenwood.info^
+||excellentalto.com^
 ||excellentankle.com^
 ||excellentbadge.pro^
 ||excellentbrass.com^
@@ -1022,6 +1032,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||fancybagel.org^
 ||fancyotter.info^
 ||fancyotter.me^
+||fancyriver.me^
 ||fernforest.biz^
 ||fernheath.me^
 ||fernthunder.com^
@@ -1066,8 +1077,10 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||fs-loader.com^
 ||funnyangle.info^
 ||funnyangle.pro^
+||funnyaster.com^
 ||funnycocoa.biz^
 ||funnycocoa.info^
+||funnyfern.com^
 ||gadzooksrudely.com^
 ||gahfinallytame.com^
 ||gahlively.com^
@@ -1124,6 +1137,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||grandbook.pro^
 ||grassmoss.com^
 ||grassviolet.com^
+||gratefulcarbon.com^
 ||gratefulcrane.pro^
 ||gratefuldawn.com^
 ||gratefulfinch.com^
@@ -1149,6 +1163,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||harmfulnow.com^
 ||healthylark.biz^
 ||healthylark.info^
+||healthypapaya.pro^
 ||heatherlilac.biz^
 ||heatherlotus.com^
 ||heatherocean.info^
@@ -1157,6 +1172,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||helpfulbottle.com^
 ||helpfulbrass.com^
 ||helpfulbrush.com^
+||helpfuldrum.com^
 ||helpfulgate.com^
 ||helpfulmaple.com^
 ||helpfulmusic.biz^
@@ -1166,6 +1182,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||hencewafer.com^
 ||heroinepro.com^
 ||heronbranch.biz^
+||heronrainbow.com^
 ||heronsunset.com^
 ||hilllilac.com^
 ||hilllotus.me^
@@ -1536,6 +1553,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||reindeermaple.mobi^
 ||reindeersea.com^
 ||reliablecandle.com^
+||reliablecherry.com^
 ||reliablecrown.com^
 ||reliablelinen.com^
 ||reliableorange.com^
@@ -1624,6 +1642,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||smoothcanoe.com^
 ||smoothglove.biz^
 ||smoothhmph.com^
+||smoothoyster.me^
 ||smoothrose.com^
 ||smugnow.com^
 ||smugpsstplus.com^
@@ -1678,6 +1697,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||spruceplant.pro^
 ||squeakyscofffar.com^
 ||staregrownup.com^
+||steadyavenue.me^
 ||steadycoast.biz^
 ||steadycoast.pro^
 ||steadycrayon.com^
@@ -1698,6 +1718,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||suddenlyany.com^
 ||sunnybasil.info^
 ||sunnybutton.me^
+||sunnycherry.com^
 ||sunnylinen.biz^
 ||sunnylinen.mobi^
 ||supafter.com^
@@ -1794,6 +1815,8 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||uprightfondly.com^
 ||upwardlywell.com^
 ||usefulblock.com^
+||usefulgate.biz^
+||usefulmetal.com^
 ||usefulorchid.com^
 ||usefulotter.com^
 ||usefulscarf.com^
@@ -1831,6 +1854,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||waterfallplain.com^
 ||wavesnow.pro^
 ||weatherheath.info^
+||whalebrook.me^
 ||whaledrizzle.com^
 ||whatfastfen.com^
 ||whatinstancedeck.com^
@@ -5683,8 +5707,10 @@ open.spotify.com#$#use-blob
 ||bebangcaromel.com^
 ||bedimmilvago.click^
 ||bedlessresizes.com^
+||bedoltcopple.com^
 ||befitkersey.com^
 ||begluctahua.com^
+||begreendiduce.cfd^
 ||beigekismat.com^
 ||belchlipin.com^
 ||beloboka.link^
@@ -5803,6 +5829,7 @@ open.spotify.com#$#use-blob
 ||coesitecubbing.com^
 ||cokeymythos.com^
 ||coleurwenchow.com^
+||collidefungusshutter.com^
 ||colordownbye.com^
 ||comalesmirled.com^
 ||comics18.cam^
@@ -5854,7 +5881,6 @@ open.spotify.com#$#use-blob
 ||cuvetteacknown.com^
 ||cv4.workers.dev^
 ||cyberspace92.net^
-||cyprussimagre.com^
 ||dabblespaver.com^
 ||daffytrainel.com^
 ||dagobasaspasia.com^
@@ -6374,6 +6400,7 @@ open.spotify.com#$#use-blob
 ||nosydorymen.com^
 ||nova-echo-cdn-34.workers.dev^
 ||novaleelds.com^
+||nowcuebnkd.icu^
 ||nplaf.com^
 ||nubbycoolly.com^
 ||nucleonfashing.com^
@@ -6405,7 +6432,6 @@ open.spotify.com#$#use-blob
 ||orbor700.com^
 ||organic-package.com^
 ||orlcloop.com^
-||ormondhathor.com^
 ||osmitepicrol.com^
 ||osmolalsunned.com^
 ||osrcabkto.in
@@ -6463,6 +6489,7 @@ open.spotify.com#$#use-blob
 ||portiasaigon.com^
 ||potentymoa.com^
 ||prabblenutrify.com^
+||prebidpici.com^
 ||predominantadmittancerustle.com^
 ||preplaneffie.com^
 ||preservedsober.com^
@@ -6573,6 +6600,7 @@ open.spotify.com#$#use-blob
 ||scarcehepatitis.com^
 ||scatteramarth.com^
 ||schizypdq.com^
+||scrivantath.com^
 ||scrivencaccias.com^
 ||scrollpushyfar.com^
 ||scudapogees.com^
@@ -6600,6 +6628,7 @@ open.spotify.com#$#use-blob
 ||shamelesspackage.pro^
 ||shboshbok.com^
 ||sherpasackage.com^
+||shewersslurp.com^
 ||shingonannates.com^
 ||shipimagesbolt.online^
 ||shottervills.com^
@@ -6812,6 +6841,7 @@ open.spotify.com#$#use-blob
 ||vaisyabam.com^
 ||valesbraises.com^
 ||varvesstekan.com^
+||vault-marble-cdn-95.workers.dev^
 ||vbopenbiznew.top^
 ||vd.7vid.net^
 ||vector26060.com^
@@ -6866,6 +6896,7 @@ open.spotify.com#$#use-blob
 ||worbledeess.com^
 ||wormierfiver.com^
 ||wreckedulpan.com^
+||wrybillacca.com^
 ||wurreseek.com^
 ||xcafuqqbgb.icu^
 ||xiafqtaswh.icu^
